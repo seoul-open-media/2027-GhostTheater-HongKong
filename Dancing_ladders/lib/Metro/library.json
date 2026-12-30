@@ -1,0 +1,7 @@
+{
+  "name": "Metro",
+  "version": "1.0.0",
+  "description": "Minimal local interval-timer utility (Metro-compatible API) for the Dancing_ladders firmware.",
+  "frameworks": "arduino",
+  "platforms": "*"
+}

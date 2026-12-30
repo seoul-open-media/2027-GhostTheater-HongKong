@@ -1,0 +1,19 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "PlatformIO Upload with Debug",
+			"type": "shell",
+			"command": "platformio run --target upload --upload-port /dev/teensy",
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "PlatformIO Monitor",
+			"type": "shell",
+			"command": "platformio device monitor --port /dev/teensy",
+			"problemMatcher": [],
+			"isBackground": true
+		}
+	]
+}
