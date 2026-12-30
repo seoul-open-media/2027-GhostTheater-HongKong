@@ -1,4 +1,4 @@
-#N canvas 358 349 1040 609 10;
+#N canvas 797 214 1040 609 10;
 #X declare -path ./customGUI;
 #X obj 501 101 cnv 15 180 63 empty \$0-PreManager-presetName \$1 5
 53 0 14 -228856 -1 0;
@@ -180,7 +180,7 @@
 #X restore 413 416 pd write-preset-file;
 #X obj 626 137 bng 15 250 50 0 empty empty PRESET 17 8 0 9 -258113
 -257985 -1;
-#X obj 814 108 declare -path ./customGUI;
+#X obj 838 337 declare -path ./customGUI;
 #X msg 653 231 sort;
 #X obj 626 180 t b b;
 #X obj 599 462 cnv 15 15 15 empty empty empty 10 12 0 14 -4160 -66577
@@ -209,8 +209,26 @@ get eliminated from the preset, f 28;
 #X text 243 323 loads the preset before calling, f 21;
 #X floatatom 152 294 5 0 0 0 - - -;
 #X obj 709 509 print;
-#X obj 503 59 r remote-PRST-change-\$1;
+#X obj 533 57 r remote-PRST-change-\$1;
 #X obj 434 65 inlet;
+#X obj 740 109 timer;
+#X obj 786 62 loadmess 1;
+#X obj 786 91 metro 1000;
+#X obj 739 136 / 1000;
+#X obj 739 165 int;
+#X obj 739 189 > 120;
+#X obj 739 228 sel 1;
+#X floatatom 786 180 5 0 0 0 - - -;
+#X msg 859 62 1;
+#X obj 736 87 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144 -1
+-1;
+#X floatatom 476 77 5 0 0 0 - - -;
+#X obj 784 209 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
+1;
+#X obj 708 262 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144
+-1 -1;
+#X obj 732 37 r remote-PRST-change-1;
+#X obj 739 256 s lrb;
 #X connect 1 0 25 0;
 #X connect 2 0 13 0;
 #X connect 2 0 26 0;
@@ -235,5 +253,19 @@ get eliminated from the preset, f 28;
 #X connect 26 2 24 1;
 #X connect 27 1 32 0;
 #X connect 33 0 2 0;
+#X connect 33 0 45 0;
 #X connect 34 0 2 0;
+#X connect 35 0 38 0;
+#X connect 36 0 37 0;
+#X connect 37 0 35 1;
+#X connect 38 0 39 0;
+#X connect 39 0 40 0;
+#X connect 39 0 42 0;
+#X connect 40 0 41 0;
+#X connect 40 0 46 0;
+#X connect 41 0 47 0;
+#X connect 41 0 49 0;
+#X connect 43 0 37 0;
+#X connect 44 0 35 0;
+#X connect 48 0 44 0;
 #X coords 0 -1 1 1 182 65 2 500 100;
