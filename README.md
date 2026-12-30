@@ -6,7 +6,7 @@
 |---|---|---|---|
 | `Ahae/` | 아해 | `2026_SeMA_North_Ahae` (북서울시립미술관 전시), 커밋 89a2e15 | 2026-07-15 |
 | `Nael/` | 나엘 | `2027_BusanMOCA/Nael_performingFanDance` | 2026-09-30 |
-| `Dancing_ladders/` | 춤추는 사다리 5대 | `2027_BusanMOCA/Dancing_ladders` | 2026-09-29 |
+| `Dancing_ladders/` | 춤추는 사다리 (코드는 5대용, 홍콩에서는 3대 사용) | `2027_BusanMOCA/Dancing_ladders` | 2026-09-29 |
 | `GF3/` | GF3 | 희범이 최종본을 올릴 자리. 아직 코드 없음 | |
 | `Ochetuji/` | 오체투지 사다리봇 | `2026_NJP/Robot/OcheTuji_ladderbot/OcheTuji_ladderbot10_NJP01` | 2026-08-10 |
 
