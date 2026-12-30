@@ -7,6 +7,7 @@
 | `Ahae/` | 아해 | `2026_SeMA_North_Ahae` (북서울시립미술관 전시), 커밋 89a2e15 | 2026-07-15 |
 | `Nael/` | 나엘 | `2027_BusanMOCA/Nael_performingFanDance` | 2026-09-30 |
 | `Dancing_ladders/` | 춤추는 사다리 5대 | `2027_BusanMOCA/Dancing_ladders` | 2026-09-29 |
+| `GF3/` | GF3 | 희범이 최종본을 올릴 자리. 아직 코드 없음 | |
 | `Ochetuji/` | 오체투지 사다리봇 | `2026_NJP/Robot/OcheTuji_ladderbot/OcheTuji_ladderbot10_NJP01` | 2026-08-10 |
 
 ## 여는 방법
@@ -26,6 +27,9 @@
 | 오체투지 | 9600 | 8 (`Xbee.ino`) | `255 번호 명령` + 25바이트 |
 
 홍콩 무선 초안의 번호와 속도는 이와 다릅니다. 홍콩용으로 맞추는 일은 남아 있습니다.
+
+- [무선통신 가이드라인](docs/wireless/README.md): 무선망, XBee 설정, 로봇 번호, 패킷, 안전 규칙
+- [로봇별 코드 수정 목록](docs/wireless/robot-code-changes.md): 각 로봇의 코드에서 고칠 파일과 줄
 
 ## 알아 둘 것
 - `Ahae/README.md`에는 부산 워크숍 때 설명이 남아 있습니다. "XBee 비활성화"라고 적혀 있지만 실제 코드는 XBee(Serial4)로 받습니다. 거기 적힌 다운로드 주소도 옛 저장소입니다.
